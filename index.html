@@ -2,60 +2,70 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta-name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dance Renewal</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<header>
-    <h1>Your Name</h1>
-    <p>Developer • Designer • Creator</p>
-</header>
+<nav>
+    <a href="#top">Home</a>
+    <a href="#about">About</a>
+    <a href="#experience">Experience</a>
+    <a href="#styles">Styles</a>
+    <a href="#join">Join</a>
+</nav>
 
-<section>
-    <h2>About Me</h2>
-    <p>
-        Write a short introduction about yourself here. Mention what you do, what you love building, 
-        and what makes your work unique.
-    </p>
-</section>
+<div id="top" class="gallery-block">
 
-<section>
-    <h2>Projects</h2>
-    <div class="projects">
-        <div class="project-card">
-            <h3>Project One</h3>
-            <p>A short description of your project. What does it do? Why is it cool?</p>
-            <a href="#">View Project</a>
-        </div>
+    <!-- HERO IMAGE -->
+    <img src="images/hero.jpg" alt="Dance Renewal" class="gallery-img fade-soft">
 
-        <div class="project-card">
-            <h3>Project Two</h3>
-            <p>Another project description. Keep it simple and engaging.</p>
-            <a href="#">View Project</a>
-        </div>
-
-        <div class="project-card">
-            <h3>Project Three</h3>
-            <p>Show off something you're proud of. Link to GitHub or a live demo.</p>
-            <a href="#">View Project</a>
-        </div>
+    <div id="about" class="gallery-text fade-soft">
+        <h2>A Fresh Beginning</h2>
+        <p>
+            Dance Renewal is a gentle, guided space to pause, breathe, and reconnect.
+            A weekly return to yourself through movement, presence, and shared music.
+        </p>
     </div>
-</section>
 
-<section>
-    <h2>Contact</h2>
-    <p>You can reach me at:</p>
-    <ul>
-        <li>Email: <a href="mailto:you@example.com">you@example.com</a></li>
-        <li>GitHub: <a href="#">github.com/yourusername</a></li>
-        <li>LinkedIn: <a href="#">linkedin.com/in/yourprofile</a></li>
-    </ul>
-</section>
+    <!-- EXPERIENCE IMAGE -->
+    <img src="images/experience.jpg" alt="Experience" class="gallery-img fade-soft">
 
-<footer>
-    © <script>document.write(new Date().getFullYear());</script> Your Name
+    <div id="experience" class="gallery-text fade-soft">
+        <h2>The Experience</h2>
+        <p>
+            Each session unfolds slowly — a softening, a settling, a quiet step forward.
+            Nothing rushed. Nothing forced. Just space to breathe and reconnect.
+        </p>
+    </div>
+
+    <!-- STYLES IMAGE -->
+    <img src="images/styles.jpg" alt="Movement Styles" class="gallery-img fade-soft">
+
+    <div id="styles" class="gallery-text fade-soft">
+        <h2>Movement Styles</h2>
+        <p>
+            Kizomba · Bachata · Salsa · West Coast Swing · Argentine Tango  
+            A vocabulary of connection, presence, and expression.
+        </p>
+    </div>
+
+    <!-- JOIN -->
+    <div id="join" class="gallery-text fade-soft">
+        <h2>Join Us</h2>
+        <p>
+            When you're ready, reach out.  
+            There’s no pressure — just an invitation.
+        </p>
+        <p>Email: you@example.com</p>
+        <p>Instagram: @dance.renewal</p>
+    </div>
+
+</div>
+
+<footer class="fade-soft">
+    © <script>document.write(new Date().getFullYear());</script> Dance Renewal · Movement, connection, renewal
 </footer>
 
 </body>
